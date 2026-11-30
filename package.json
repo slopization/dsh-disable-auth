@@ -1,0 +1,43 @@
+{
+  "name": "dsh-disable-auth",
+  "version": "0.1.0",
+  "description": "Disable DSH stock browser auth (Host/Origin trust fence + signed cookie) so an external reverse proxy (nginx) is the sole authentication edge.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "auth",
+    "reverse-proxy"
+  ],
+  "license": "MIT",
+  "author": "sodo",
+  "type": "module",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slopization/dsh-disable-auth.git"
+  },
+  "homepage": "https://github.com/slopization/dsh-disable-auth#readme",
+  "bugs": {
+    "url": "https://github.com/slopization/dsh-disable-auth/issues"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "package.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

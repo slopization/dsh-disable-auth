@@ -1,0 +1,15 @@
+# dsh-disable-auth — profile patch layer.
+#
+# Inserts the disable-auth plugin into the Cordis graph. The plugin overrides
+# the HostConnectionService's requestRejection and authorizeIndex methods so
+# that the Host/Origin trust fence (403) and the signed-cookie check (401)
+# become no-ops. An external reverse proxy (nginx) then becomes the sole
+# authentication edge; DSH stays loopback-only behind it.
+#
+# This is intentionally a runtime override of the connection service instance,
+# not a code patch to dsh-client-connection, so it survives DSH upgrades as
+# long as the `connection` service keeps exposing requestRejection/authorizeIndex.
+
+- insert:
+    - id: disable-auth
+      name: 'dsh-disable-auth'

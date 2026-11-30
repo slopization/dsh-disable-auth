@@ -1,0 +1,3 @@
+# local backups
+*.bak-*
+node_modules/
