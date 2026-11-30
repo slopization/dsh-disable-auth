@@ -9,7 +9,9 @@
       "description": "Disables DSH stock browser auth (Host/Origin trust fence + signed cookie) so an external reverse proxy (nginx) is the sole authentication edge.",
       "author": "sodo",
       "homepage": "https://github.com/slopization/dsh-disable-auth#readme",
-      "repository": { "url": "https://github.com/slopization/dsh-disable-auth" },
+      "repository": {
+        "url": "https://github.com/slopization/dsh-disable-auth"
+      },
       "versions": [
         {
           "version": "0.1.0",
@@ -19,7 +21,33 @@
             "url": "https://github.com/slopization/dsh-disable-auth",
             "commit": "b39ab7222cd7589b994be0ba2b16cbcd0dc66d02"
           },
-          "engines": { "dsh": ">=0.2.0-rc.2" }
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-legacy-shims",
+      "title": "Legacy Shims",
+      "description": "Head-first classic-script shims (Iterator helpers + AbortSignal.any/timeout) so the DSH web UI boots on browsers that predate ES2025.",
+      "author": "sodo",
+      "homepage": "https://github.com/slopization/dsh-legacy-shims#readme",
+      "repository": {
+        "url": "https://github.com/slopization/dsh-legacy-shims"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796034646,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/slopization/dsh-legacy-shims",
+            "commit": "e68bedc8264f0e8b6c906511d2334ba4e9854438"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.3"
+          }
         }
       ]
     }
