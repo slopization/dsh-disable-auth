@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "title": "sodo's DSH plugins",
+  "description": "DSH plugins published by sodo",
+  "plugins": [
+    {
+      "name": "dsh-disable-auth",
+      "title": "Disable Auth",
+      "description": "Disables DSH stock browser auth (Host/Origin trust fence + signed cookie) so an external reverse proxy (nginx) is the sole authentication edge.",
+      "author": "sodo",
+      "homepage": "https://github.com/slopization/dsh-disable-auth#readme",
+      "repository": { "url": "https://github.com/slopization/dsh-disable-auth" },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796009394,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/slopization/dsh-disable-auth",
+            "commit": "b39ab7222cd7589b994be0ba2b16cbcd0dc66d02"
+          },
+          "engines": { "dsh": ">=0.2.0-rc.2" }
+        }
+      ]
+    }
+  ]
+}
