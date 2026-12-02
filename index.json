@@ -38,6 +38,18 @@
       },
       "versions": [
         {
+          "version": "1.1.0",
+          "publishTimestamp": 1796216037,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/slopization/dsh-legacy-shims",
+            "commit": "50cd441892f8972e1abe96074fa9864cd4c9ca15"
+          },
+          "engines": {
+            "dsh": ">=0.1.5-rc.3"
+          }
+        },
+        {
           "version": "1.0.0",
           "publishTimestamp": 1796034646,
           "source": {
